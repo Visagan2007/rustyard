@@ -1,6 +1,6 @@
 name = "Prism Launcher (Rust)"
 repository = "https://github.com/Visagan2007/PrismLauncher-Rust"
-description = "Independent Rust reimplementation of Prism Launcher for managing Minecraft: Java Edition instances, mods and modpacks."
+description = "Independent Rust reimplementation of Prism Launcher for managing Minecraft: Java Edition instances, mods, modpacks, mod loaders and accounts."
 alternatives_to = ["prism-launcher"]
 category = "games"
 icon = "https://raw.githubusercontent.com/Visagan2007/PrismLauncher-Rust/HEAD/assets/app-icon.png"
