@@ -2,8 +2,8 @@ name = "Prism Launcher (Rust)"
 repository = "https://github.com/Visagan2007/PrismLauncher-Rust"
 description = "Independent Rust reimplementation of Prism Launcher for managing Minecraft: Java Edition instances, mods, modpacks, mod loaders and accounts."
 alternatives_to = [
-  { name = "minecraft", relation = "partial",
-    notes = "Launches Minecraft: Java Edition with a Microsoft or offline account, and keeps separate instances, each with its own game version, mod loader (Fabric, Forge, NeoForge or Quilt), mods and modpacks from Modrinth and CurseForge, and Java runtime. It does not install or launch Bedrock Edition or Mojang's other games, and it does not sell the game: a Microsoft account that owns Minecraft is still needed to play online. It is an independent reimplementation of Prism Launcher, not made by its team or by Mojang. Windows is the platform it is tested on most; some features are less tested on macOS and Linux. Compared from the project's documentation, not by running it.",
+  { name = "prism-launcher", relation = "partial",
+    notes = "Reimplements Prism Launcher in Rust: separate Minecraft: Java Edition instances, each with its own game version, mod loader (Fabric, Forge, NeoForge or Quilt), mods and modpacks from Modrinth and CurseForge, and Java runtime, with Microsoft or offline accounts. It can copy an existing Prism Launcher, PolyMC or MultiMC profile. It aims for full parity but is a young project, tested mostly on Windows, so some features are less tested on macOS and Linux. It is not made by the Prism Launcher team. Keep Prism Launcher if a feature you rely on behaves differently. Compared from the project's documentation, not by running it.",
     compared_on = "windows",
     checked = "2026-12-21" },
 ]
